@@ -1,0 +1,26 @@
+{
+  "name": "whatsapp-clinic-lead-agent",
+  "version": "1.0.0",
+  "description": "Agente supervisor de WhatsApp para classificação de leads da clínica de fisioterapia",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.54.0",
+    "googleapis": "^144.0.0",
+    "node-cron": "^3.0.3",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.1-alpha.1",
+    "dotenv": "^16.4.5",
+    "puppeteer": "^22.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
